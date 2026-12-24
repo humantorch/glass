@@ -38,6 +38,11 @@ Every slash command, every MCP tool, every session you'd have in a standalone te
 - **Smarter vault tool use**: Claude now gets guidance on when the vault tools work better than plain file reads, such as for links, open notes, tags, canvases, and actions in Obsidian.
 - **Accurate update checks**: Update checks now look in the correct Glass repository, and the vault server shows up as obsidian-glass with the real plugin version.
 - **Cleaner wording**: The old plugin name is gone from all on-screen text, and the /mcp reconnect tip now reads as a fallback in every supported language.
+
+## 1.16.3
+
+- **Newer quick-ask models**: The quick-ask model picker now offers Sonnet 5.6, Opus 5.6, and Fable 5.2 in place of Sonnet 5.5, Opus 5.5, and Fable 5.1.
+- **Automatic model upgrade**: If you had an older Sonnet, Opus, or Fable model selected for quick-ask, Glass switches you to the current version.
 <!-- WHATS-NEW-END -->
 
 <a name="features"></a>
